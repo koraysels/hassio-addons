@@ -38,3 +38,12 @@ configuration:
     description: >-
       Leave on info. Debug logs every request, which is only useful when
       something is wrong.
+  llm_base_url:
+    name: Assistant endpoint
+    description: OpenAI-compatible base URL for the built-in assistant. Empty uses the default.
+  llm_model:
+    name: Assistant model
+    description: Model name at that endpoint.
+  llm_api_key:
+    name: Assistant API key
+    description: Key for that endpoint. The assistant is off without one.

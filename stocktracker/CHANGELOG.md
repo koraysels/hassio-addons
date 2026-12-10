@@ -1,3 +1,12 @@
+# 1.1.1
+
+- Keytrade import, brokers switched on and off independently.
+- The 24-hour chart counts funds at their last daily price, so it matches the
+  total.
+- One-time database restore: put `db.sqlite3` in
+  `/addon_configs/<slug>/restore/` and restart; the old database is kept.
+- Assistant options: `llm_base_url`, `llm_model`, `llm_api_key`.
+
 # 1.0.1
 
 - New options: `allow_registration` (default off), `price_refresh_hour`,

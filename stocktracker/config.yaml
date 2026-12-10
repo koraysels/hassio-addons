@@ -1,5 +1,5 @@
 name: Stocktracker
-version: "1.0.1"
+version: "1.1.1"
 slug: stocktracker
 description: >-
   Personal portfolio tracker: import MeDirect/Bolero contract notes, live
@@ -12,6 +12,9 @@ arch:
   - aarch64
   - amd64
 init: false
+# /config inside the add-on; drop a database in restore/ there to import it.
+map:
+  - addon_config:rw
 ports:
   8000/tcp: 8000
 ports_description:
@@ -29,6 +32,9 @@ options:
   allow_registration: false
   price_refresh_hour: 19
   log_level: info
+  llm_base_url: ""
+  llm_model: ""
+  llm_api_key: ""
 schema:
   admin_username: str
   admin_password: password
@@ -37,3 +43,6 @@ schema:
   allow_registration: bool
   price_refresh_hour: int(0,23)
   log_level: list(info|debug|warning)
+  llm_base_url: str?
+  llm_model: str?
+  llm_api_key: password?
