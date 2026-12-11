@@ -1,3 +1,9 @@
+# 1.1.3
+
+- "Open web UI" button on the add-on page.
+- Read-only MCP server on port 8001 for assistants such as Hermes; it needs a
+  personal API token from the Account page.
+
 # 1.1.1
 
 - Keytrade import, brokers switched on and off independently.
