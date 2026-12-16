@@ -1,3 +1,7 @@
+# 1.1.4
+
+- Uses less memory: one web process with four threads instead of two processes.
+
 # 1.1.3
 
 - "Open web UI" button on the add-on page.
